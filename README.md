@@ -21,3 +21,5 @@ The calculator uses data extracted from the local game file supplied for this pr
 ## Project scope
 
 This is a community-made prototype and is not affiliated with or endorsed by the creators of Anime Pixel Legends. Names, artwork, and other game assets remain the property of their respective owners.
+
+## https://samuel12216321-maker.github.io/apl-damage-calculator/
